@@ -9,7 +9,7 @@ from aiogram.fsm.state import State, StatesGroup
 from aiogram.types import ReplyKeyboardMarkup, KeyboardButton, ReplyKeyboardRemove, InlineKeyboardMarkup, InlineKeyboardButton
 from aiohttp import web
 
-TOKEN = "9043468583:AAGvzvhETodjG76TSc8Q1Ix77WDKHyHu6a0"
+TOKEN = "9043468583:AAEIw_j6peM99yTtR9PMXLO5sySOmaJJdzQ"
 BAZA_KANAL_ID = -1006078257687
 ADMIN_ID = 6239550580
 
