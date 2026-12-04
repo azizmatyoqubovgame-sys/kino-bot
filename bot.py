@@ -9,9 +9,9 @@ from aiogram.types import (
 )
 from aiohttp import web
 
-TOKEN = "9043468583:AAEIw_j6peM99yTtR9PMXLO5sySOmaJJdzQ"
-BAZA_ID = -1006078257687        # Kinolar va baza.json saqlanadigan yopiq kanal
-POST_KANAL_ID = -1001234567890  # <-- SHU YERGA POST TUSHADIGAN KANAL ID SINI YOZING
+TOKEN = "9043468583:AAGvUEhAzW3TlguDBibts3Bj5DB3HTzFTrM"
+BAZA_ID = -1006029564637        # Kinolar va baza.json saqlanadigan yopiq kanal
+POST_KANAL_ID = -1005774034570  # <-- SHU YERGA POST TUSHADIGAN KANAL ID SINI YOZING
 ADMIN_ID = 6239550580
 
 bot = Bot(token=TOKEN)
